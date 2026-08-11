@@ -110,8 +110,6 @@ nav a:not(.active):hover
    padding-right: 2rem;
 }
 
-
-
 .points_and_photo_flexbox
 {
     display: flex;
@@ -133,6 +131,16 @@ nav a:not(.active):hover
     max-height: 4.5rem;
     width: auto;
     object-fit: contain;
+}
+
+dialog
+{
+    margin: auto;
+}
+
+.driver_modal
+{
+    
 }
 
 
