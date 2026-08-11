@@ -85,7 +85,15 @@ nav a:not(.active):hover
     justify-content: space-between;
     align-items: center;
     min-height: 6rem;
+    transition: ease-in-out 0.3s;
 }  
+
+.team_card:hover, .driver_card:hover
+{
+    transform: translateY(-5px);
+    cursor: pointer;
+}
+
 
 .team_card p, .driver_card p
 {
@@ -125,4 +133,33 @@ nav a:not(.active):hover
     max-height: 4.5rem;
     width: auto;
     object-fit: contain;
+}
+
+
+@media (max-width: 768px)
+{
+    nav
+    {
+        gap: 1.5rem;
+        height: auto;   
+        min-height: 7vh;
+        padding: 1rem 0;
+    }
+
+    .driver_card p, .team_card p
+    {
+        font-size: 1.2rem;
+    }
+    
+    .driver-standings, .team-standings
+    {
+        width: 95%;
+    }
+
+    .driver_card, .team_card
+    {
+        margin: 0 0 10px 0;
+        padding: 0 10px;
+    }
+
 }
