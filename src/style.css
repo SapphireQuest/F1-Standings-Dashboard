@@ -140,8 +140,41 @@ dialog
 
 .driver_modal
 {
-    
+   min-width: 5rem;
+   min-height: 4rem; 
+   width: 50vw;
+   height: 40vh;
+   overflow: hidden;
+   border-radius: 20px;
+   box-shadow: 5px 10px 20px black;
+   border: 2px solid black;
 }
+
+.modal_driver_name
+{
+    justify-content: center;
+    align-items: center;
+    display: flex;
+    padding: 0.2rem;
+}
+
+.modal_driver_name h3
+{
+    color: white;
+    font-size: 3rem;
+}
+
+.modal_driver_info
+{
+    height: 100%;
+}
+
+dialog::backdrop
+{
+  background-color: rgba(0, 0, 0, 0.4); 
+  backdrop-filter: blur(10px); 
+}
+
 
 
 @media (max-width: 768px)
