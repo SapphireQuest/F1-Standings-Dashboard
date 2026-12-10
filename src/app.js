@@ -15,33 +15,6 @@ const getDriverStandingsData = async () => {
     return data;
 };
 
-const openModal = (position,first_name,last_name,team_name,team_color, points, photo_url) => {
-    const modal = document.createElement("dialog");
-    modal.innerHTML = `
-        <div class="modal_driver_name">
-            <h3>${first_name} ${last_name}</h3>
-        </div>
-        <div class="modal_driver_info">
-            <button class="closeDriverModal">Close</button>
-        <div>
-    `;
-
-    modal.style.backgroundColor = `#${team_color}`;
-    modal.classList.add("driver_modal");
-    document.body.appendChild(modal);
-    modal.showModal();
-
-    modal.querySelector(".closeDriverModal").addEventListener("click", () => {
-        modal.close();
-    });
-
-    modal.addEventListener("close", () => {
-        modal.remove();
-    });
-};
-
-
-
 const displayDriverStandingsData = (data) => {
     for (const driver of data)
     {
@@ -63,10 +36,6 @@ const displayDriverStandingsData = (data) => {
         driverDiv.classList.add("driver_card");
         const card_color = `#${team_color}`;
         driverDiv.style.backgroundColor = card_color;
-        driverDiv.addEventListener("click", () => {
-            openModal(position,first_name,last_name,team_name,team_color, points, photo_url);
-        });
-        
         driver_standings_div.appendChild(driverDiv);
     }
 };
